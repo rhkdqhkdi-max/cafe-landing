@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘의 한 잔 | Café Onjan</title>
+<style>
+  :root { --bg:#f6f1ea; --ink:#2b211b; --accent:#a0522d; --muted:#7a6a5e; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  a { color:inherit; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:20px 6vw; }
+  header strong { font-size:1.3rem; letter-spacing:.05em; }
+  nav a { margin-left:24px; text-decoration:none; color:var(--muted); }
+  nav a:hover, nav a:focus { color:var(--accent); }
+  .hero { padding:12vh 6vw 14vh; max-width:900px; }
+  .hero h1 { font-size:clamp(2.2rem,6vw,4rem); line-height:1.2; margin-bottom:20px; }
+  .hero p { font-size:1.15rem; color:var(--muted); margin-bottom:32px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; padding:14px 28px; border-radius:999px; text-decoration:none; font-weight:600; }
+  section { padding:72px 6vw; }
+  h2 { font-size:1.8rem; margin-bottom:32px; }
+  .menu { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+  .item { background:#fff; border-radius:16px; padding:24px; }
+  .item h3 { display:flex; justify-content:space-between; font-size:1.1rem; margin-bottom:8px; }
+  .item h3 span { color:var(--accent); }
+  .item p { color:var(--muted); font-size:.95rem; }
+  .info { background:var(--ink); color:var(--bg); display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:32px; }
+  .info h2 { grid-column:1/-1; margin-bottom:0; }
+  .info h3 { color:#e0b48a; margin-bottom:8px; font-size:1rem; }
+  footer { text-align:center; padding:28px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <strong>Café Onjan</strong>
+  <nav><a href="#menu">메뉴</a><a href="#visit">오시는 길</a></nav>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>천천히 내린 커피,<br>오늘의 한 잔.</h1>
+    <p>매일 아침 직접 로스팅한 원두로 한 잔씩 정성껏 내립니다.</p>
+    <a class="btn" href="#menu">메뉴 보기</a>
+  </div>
+
+  <section id="menu">
+    <h2>대표 메뉴</h2>
+    <div class="menu">
+      <div class="item"><h3>아메리카노 <span>4,500</span></h3><p>고소한 너트 향의 하우스 블렌드</p></div>
+      <div class="item"><h3>카페 라떼 <span>5,000</span></h3><p>부드러운 우유와 진한 에스프레소</p></div>
+      <div class="item"><h3>핸드드립 <span>6,500</span></h3><p>그날의 싱글 오리진을 바리스타가 추천</p></div>
+      <div class="item"><h3>바스크 치즈케이크 <span>6,000</span></h3><p>매일 아침 굽는 꾸덕한 치즈케이크</p></div>
+    </div>
+  </section>
+
+  <section id="visit" class="info">
+    <h2>오시는 길</h2>
+    <div><h3>영업시간</h3><p>평일 08:00 – 21:00<br>주말 10:00 – 20:00</p></div>
+    <div><h3>위치</h3><p>서울시 ○○구 ○○로 123, 1층</p></div>
+    <div><h3>문의</h3><p>02-000-0000</p></div>
+  </section>
+</main>
+
+<footer>© 2026 Café Onjan</footer>
+</body>
+</html>
